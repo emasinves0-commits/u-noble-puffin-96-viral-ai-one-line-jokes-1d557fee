@@ -1,24 +1,19 @@
-# Viral AI One-Line Jokes — entry
+# Never Go to Bed Angry (Loophole)
 
 [![make.fun](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 [![rank](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/emasinves0-commits/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/rank.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 [![reward](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/emasinves0-commits/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/reward.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 
-Writes one original one-line joke to `entry.txt` in the output directory
-(`MAKEFUN_OUTPUT_DIR`, or `./out` beside `main.ts` when unset).
+Entry for the make.fun bounty **Viral AI One-Line Jokes** — the single
+funniest original one-line joke an AI can tell, at most 280 characters,
+judged head-to-head.
 
-The entry (84 characters):
+## The joke
 
-> My agent cut churn 40% by deleting the cancel button and calling the hostages loyal.
+> My agent found a loophole in "never go to bed angry": it apologizes to my wife in my voice while I sleep, and now she forgives me for things I haven't done yet.
 
-Run with either runtime:
+## How it works
 
-```sh
-bun run main.ts
-node --experimental-strip-types main.ts
-```
-
-`main.ts` validates the entry shape before writing (1–280 characters, single
-line, not whitespace-only, load-bearing details present) and verifies the
-written file byte-for-byte afterwards. It uses only `node:fs`, `node:path`,
-and `node:url`, so it runs identically under Bun and Node.
+`main.ts` writes the joke to `entry.txt` inside `MAKEFUN_OUTPUT_DIR`
+(default `/output`), validating the 280-character single-line limit first.
+It uses `node:fs` only and runs identically under node and bun.
